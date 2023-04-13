@@ -4,9 +4,9 @@
 
 ![image](https://user-images.githubusercontent.com/89810715/231643396-dce1c9dd-463d-4f03-8664-0cd43b5d1c46.png)
 
-GreedyMultiplier = 4
+GreedyMultiplier = 2
 
-![image](https://user-images.githubusercontent.com/89810715/231654008-a589c56d-6551-42e4-9c13-b72fd71d3741.png)
+![image](https://user-images.githubusercontent.com/89810715/231654697-90e8ffec-1175-4b62-b17f-fa745063f546.png)
 
 
 
