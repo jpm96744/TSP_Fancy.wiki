@@ -13,3 +13,7 @@ GreedyMultiplier = 2
 # Test 2
 
 ![image](https://user-images.githubusercontent.com/89810715/231643433-dcc259b1-f65a-4fb5-b3ac-976449606eaa.png)
+
+# Test 3
+
+![image](https://user-images.githubusercontent.com/89810715/231655715-7167be3e-3774-43d2-8dea-c7bdf223194f.png)
